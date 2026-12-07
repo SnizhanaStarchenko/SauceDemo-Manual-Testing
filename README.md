@@ -17,8 +17,8 @@ A personal Manual QA testing project for the SauceDemo web application
 * Negative Testing
 
 **Test Documentation:**
-* [Requirements](./requirements/Requirements.md) — functional requirements describing the expected application behavior.
-* [Test Plan](./test-plan/Test-Plan.md) — testing scope, objectives, approach, environment, and entry/exit criteria.
+* [Requirements](requirements/Requirements.md) — functional requirements describing the expected application behavior.
+* [Test Plan](test-plan/TestPlan.md) — testing scope, objectives, approach, environment, and entry/exit criteria.
 * Test Checklists — lists of testing conditions and scenarios.
 * Test Cases — detailed positive and negative test scenarios with steps and expected results.
 * Bug Reports — documented defects with reproduction steps, severity, and priority.
