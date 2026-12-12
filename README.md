@@ -6,10 +6,10 @@ A personal Manual QA testing project for the SauceDemo web application
 **Tools:** Google Chrome, Chrome DevTools, Google Sheets, Qase, Jira, VS Code, Git, Github.
 
 **Testing Scope:**
-* **Authentication** — Login, logout, valid and invalid credentials, empty fields, and locked-out user behavior.
-* **Products / Inventory** — Product listing, product information, product details, and sorting functionality.
-* **Shopping Cart** — Adding and removing products, cart badge counter, and cart contents.
-* **Checkout** — Checkout navigation, form validation, order overview, price calculations, and order completion.
+* **Authentication** - Login, logout, valid and invalid credentials, empty fields, and locked-out user behavior.
+* **Products / Inventory** - Product listing, product information, product details, and sorting functionality.
+* **Shopping Cart** - Adding and removing products, cart badge counter, and cart contents.
+* **Checkout** - Checkout navigation, form validation, order overview, price calculations, and order completion.
 
 **Testing Types:**
 * Functional Testing
@@ -17,10 +17,10 @@ A personal Manual QA testing project for the SauceDemo web application
 * Negative Testing
 
 **Test Documentation:**
-* [Requirements](requirements/Requirements.md) — functional requirements describing the expected application behavior.
-* [Test Plan](test-plan/TestPlan.md) — testing scope, objectives, approach, environment, and entry/exit criteria.
-* Test Checklists — lists of testing conditions and scenarios.
-* Test Cases — detailed positive and negative test scenarios with steps and expected results.
-* Bug Reports — documented defects with reproduction steps, severity, and priority.
-* Requirements Traceability Matrix (RTM) — mapping between requirements and test cases.
-* Test Summary Report — overview of test execution, coverage, identified defects, and testing results.
+* [Requirements](requirements/Requirements.md) - functional requirements describing the expected application behavior.
+* [Test Plan](test-plan/TestPlan.md) - testing scope, objectives, approach, environment, and entry/exit criteria.
+* Test Checklists - lists of testing conditions and scenarios.
+* Test Cases - detailed positive and negative test scenarios with steps and expected results.
+* Bug Reports - documented defects with reproduction steps, severity, and priority.
+* Requirements Traceability Matrix (RTM) - mapping between requirements and test cases.
+* Test Summary Report - overview of test execution, coverage, identified defects, and testing results.
