@@ -3,7 +3,7 @@ A personal Manual QA testing project for the SauceDemo web application
 
 **Project Overview:** Manual functional testing of the [SauceDemo](https://www.saucedemo.com/) e-commerce web application. The project focuses on core user flows, including authentication, product browsing, shopping cart operations, and checkout. Testing covers `standard_user` and `locked_out_user` accounts.
 
-**Tools:** Google Chrome, Chrome DevTools, Google Sheets, Qase, Jira, VS Code, Git, Github.
+**Tools:** Google Chrome, Google Sheets, Qase, Jira, VS Code, Git, Github.
 
 **Testing Scope:**
 * **Authentication** - Login, logout, valid and invalid credentials, empty fields, and locked-out user behavior.

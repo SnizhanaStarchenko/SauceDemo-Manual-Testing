@@ -85,7 +85,6 @@ The testing process will include:
 | Testing Method | Manual |
 | Test Management Tool | Qase |
 | Defect Tracking Tool | Jira |
-| Browser Developer Tools | Chrome DevTools |
 | Documentation | Google Sheets, VS Code |
 | Version Control | Git, GitHub |
 
