@@ -22,5 +22,5 @@ A personal Manual QA testing project for the SauceDemo web application
 * [Test Checklists](https://github.com/SnizhanaStarchenko/SauceDemo-Manual-Testing/blob/main/checklists/TestChecklist.pdf) - lists of testing conditions and scenarios.
 * Test Cases - detailed positive and negative test scenarios with steps and expected results.
 * Bug Reports - documented defects with reproduction steps, severity, and priority.
-* Requirements Traceability Matrix (RTM) - mapping between requirements and test cases.
+* [Requirements Traceability Matrix (RTM)](https://github.com/SnizhanaStarchenko/SauceDemo-Manual-Testing/blob/main/rtm/RequirementsTraceabilityMatrix.md) - mapping between requirements and test cases.
 * Test Summary Report - overview of test execution, coverage, identified defects, and testing results.
