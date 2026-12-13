@@ -1,6 +1,6 @@
 # Requirements Traceability Matrix (RTM) - SauceDemo
 
-**Project:** SauceDemo (`https://www.saucedemo.com/`)  
+**Project:** SauceDemo (https://www.saucedemo.com/)  
 **Scope:** Authentication, Inventory, Shopping Cart, Checkout (24 Test Cases)  
 **Test Execution Status:** 24 / 24 Passed (Qase Test Cases: `SAUCE-1` - `SAUCE-24`)
 
