@@ -1,4 +1,4 @@
-# Requirements — SauceDemo
+# Requirements - SauceDemo
 
 ## 1. Document Information
 

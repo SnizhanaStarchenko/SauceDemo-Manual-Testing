@@ -1,4 +1,4 @@
-# Test Plan — SauceDemo
+# Test Plan - SauceDemo
 
 ## 1. Document Information
 
