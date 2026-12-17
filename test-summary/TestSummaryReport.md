@@ -114,7 +114,7 @@ Based on the exit criteria defined in [TestPlan.md](../test-plan/TestPlan.md):
 | Requirements Specification | [Requirements.md](../requirements/Requirements.md) |
 | Test Plan | [TestPlan.md](../test-plan/TestPlan.md) |
 | Test Checklist | [TestChecklist.pdf](../checklists/TestChecklist.pdf) |
-| Test Cases (Qase Export) | [TestCases.pdf](../test-cases/TestCases.pdf) |
+| Test Cases (Qase Export) | [TestCases.md](https://github.com/SnizhanaStarchenko/SauceDemo-Manual-Testing/blob/main/test-cases/TestCases.md) |
 | Requirements Traceability Matrix | [RequirementsTraceabilityMatrix.md](../rtm/RequirementsTraceabilityMatrix.md) |
 | Bug Reports (Jira) | [BugReports.md](../bug-reports/BugReports.md) |
 | Test Summary Report | [TestSummaryReport.md](./TestSummaryReport.md) (this document) |
