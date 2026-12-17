@@ -8,6 +8,6 @@ All test cases are organized into **4 suites** in **Qase**:
 - **Shopping Cart** (`TC-17`-`TC-20`)
 - **Checkout** (`TC-21`-`TC-24`)
 
-### Full Qase Export: [TestCases]()
+### Full Qase Export: [TestCases](https://github.com/SnizhanaStarchenko/SauceDemo-Manual-Testing/blob/main/test-cases/TestCases.pdf)
 
 
