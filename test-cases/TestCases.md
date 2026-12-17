@@ -10,4 +10,4 @@ All test cases are organized into **4 suites** in **Qase**:
 
 ### Full Qase Export: [TestCases](https://github.com/SnizhanaStarchenko/SauceDemo-Manual-Testing/blob/main/test-cases/TestCases.pdf)
 
-
+### Test Execution was performed using Qase: [Test Run](https://github.com/SnizhanaStarchenko/SauceDemo-Manual-Testing/blob/main/test-cases/TestRun_SauceDemo_Report.pdf)
