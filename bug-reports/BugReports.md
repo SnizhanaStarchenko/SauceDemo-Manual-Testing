@@ -9,8 +9,9 @@
 
 ### **Screenshots**
 
-*()*
-
+![SAUCE-1](https://github.com/SnizhanaStarchenko/SauceDemo-Manual-Testing/blob/main/screenshots/sauce-1_part1.png?raw=true)
+![SAUCE-1](https://github.com/SnizhanaStarchenko/SauceDemo-Manual-Testing/blob/main/screenshots/sauce-1_part2.png?raw=true)
+![SAUCE-1](https://github.com/SnizhanaStarchenko/SauceDemo-Manual-Testing/blob/main/screenshots/sauce-1_part3.png?raw=true)
 ---
 
 ### SAUCE-3: Postal Code field accepts special characters without validation
@@ -20,4 +21,6 @@
 
 ### **Screenshots**
 
-*()*
+![SAUCE-3](https://github.com/SnizhanaStarchenko/SauceDemo-Manual-Testing/blob/main/screenshots/sauce-3_part1.png?raw=true)
+![SAUCE-3](https://github.com/SnizhanaStarchenko/SauceDemo-Manual-Testing/blob/main/screenshots/sauce-3_part2.png?raw=true)
+![SAUCE-3](https://github.com/SnizhanaStarchenko/SauceDemo-Manual-Testing/blob/main/screenshots/sauce-3_part3.png?raw=true)
