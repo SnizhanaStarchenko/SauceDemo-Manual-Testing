@@ -39,7 +39,7 @@ The following modules and functionalities will be tested:
 The following testing types will be performed:
 
 - **Functional Testing:** Verification of application functionality against documented requirements.
-- **UI Testing:** Verification of interface elements, layout, and usability.
+- **UI Testing:** Verification of required interface elements, displayed product and cart information, input fields, buttons, badges, and validation messages.
 - **Negative Testing:** Verification of application behavior when invalid or unexpected inputs are provided.
 
 ### 3.2 Out of Scope
